@@ -30,7 +30,7 @@ Used for the job, not as a hello-world: `Agent`, `@tool` read scope and a danger
 
 ### 20% Reproducibility and a short demo
 
-`sh scripts/run.sh` is the local command. Replay Mode needs no key. `runs/e2e/replay-trace.json` is a committed end-to-end trace with real checksums and a real echo `run_id`. `make test` runs the pytest suite. A demo video was not recorded in this pass.
+`sh scripts/run.sh` is the local command. Replay Mode needs no key. `runs/e2e/replay-trace.json` is a committed end-to-end trace with real checksums and a real echo `run_id`. `make test` runs the pytest suite. Demo video: https://youtu.be/TRrOujbWzF8
 
 ### 10% Relevance to Cortensor builder workflows
 

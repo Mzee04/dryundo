@@ -7,6 +7,8 @@ Before you run a database migration, DryUndo runs it on a copy, shows exactly wh
 DryUndo is a SQLite migration safety proof & OpenMinion 0.1.27 agent built for **Cortensor Hackathon #5**. It copies the database, computes a logical SHA-256 checksum of schema and rows, diffs exact rows losing data, runs up + down on a fresh copy (`MATCH` vs `MISMATCH`), and pauses on OpenMinion's `@tool(dangerous=True)` `approval_callback` before touching the real database file.
 
 - **Public GitHub Repo:** https://github.com/Mzee04/dryundo
+- **Live Demo:** https://dryundo.onrender.com
+- **Demo Video:** https://youtu.be/TRrOujbWzF8
 - **Building Blocks Matrix (10 blocks):** [`BUILDING_BLOCKS.md`](BUILDING_BLOCKS.md)
 - **One-Command Repro Scripts (7 findings):** [`findings/`](findings/)
 - **What We Learned:** [`docs/WHAT_WE_LEARNED.md`](docs/WHAT_WE_LEARNED.md)
